@@ -1,0 +1,41 @@
+# Estado da sessão e dados locais (nunca publicar)
+ESTADO.md
+CLAUDE.local.md
+conhecidos*
+known_hosts*
+*.pem
+*.key
+.env*
+
+# Mídia gerada e projetos
+videos/
+quadros/
+voz/
+/roteiro.md
+/movimentos.md
+/prompts-imagens.md
+/roteiro-*.md
+/movimentos-*.md
+/entrada/*
+!/entrada/README.md
+!/entrada/_modelo-projeto/
+
+# Referências: só a estrutura vai para o Git
+/biblioteca/**/*
+!/biblioteca/**/
+!/biblioteca/**/.gitkeep
+!/biblioteca/README.md
+!/biblioteca/FONTES.md
+referencias/minimax-h3/baixados/
+referencias/transcricoes/*.txt
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.safetensors
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
