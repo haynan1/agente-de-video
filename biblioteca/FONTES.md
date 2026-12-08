@@ -49,3 +49,17 @@ O H3 aceita até 3 vídeos de referência por trecho. O caminho mais controláve
 3. **Bíblia da marca:** tom de voz, cores, o que o produto promete (e o que não pode prometer).
 4. **Vídeos que você amou e por quê**, em uma frase cada ("o freio de corpo inteiro aos 0:12").
 5. **Métrica do anúncio:** onde a pessoa tem que parar de rolar e o que ela tem que sentir no fim.
+
+## 6. Bibliotecas de anúncios (estudo de criativos)
+Testadas em 12/2026. Guarde o que baixar em `1-estudo-linguagem/` (só estudo) e registre num CATALOGO.md.
+| Plataforma | O que tem | Acesso | Como baixar |
+|---|---|---|---|
+| **Biblioteca de Anúncios da Meta** | Todo anúncio ativo no Facebook e no Instagram | Grátis, sem conta | `yt-dlp "https://www.facebook.com/ads/library/?id=<ID>"` (funcionou em 15 de 18) |
+| **WhatScales** (`/formats/3d-pixar-animations`, `drama-cartoon-ads`, `mini-drama-singing-ads`) | 6 anúncios por formato, no ar, com a estrutura e os tempos | Grátis para 6 por formato; completo a partir de US$49/mês | MP4 direto na página |
+| **Ghostfeed** (blog "Pixar-style 3D story ads") | Os 21 anúncios contados, com links para a Meta e os números do formato | Grátis | Links da Meta + yt-dlp |
+| **Starpop** (`/disney-pixar-ads-swipe-file`, `/ai-ad-library`) | 12 exemplos grátis; 31 mil anúncios 3D classificados | Grátis parcial; assinatura | MP4 direto na página |
+| **AdManage** | 15,7 milhões de anúncios; o filtro "Pixar Style 3D" fica no produto | Conta | Sem download na parte aberta |
+| **TikTok Creative Center** (Top Ads) | Anúncios do TikTok ordenados por resultado | Grátis | Pela página |
+| **Foreplay, Atria, Gethookd** | Swipe file e busca de anúncios | Pagos | Extensão do navegador |
+| **Behance / Vimeo** | Campanhas de estúdio (moda 3D) | Grátis | Behance bloqueia robô; Vimeo às vezes exige senha |
+| **Blender Studio** | Curtas 3D profissionais, licença **CC-BY** | Grátis | YouTube do Blender Studio ou studio.blender.org |
